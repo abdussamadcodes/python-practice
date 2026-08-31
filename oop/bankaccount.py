@@ -5,7 +5,7 @@ class Bankaccount:
     def deposit(self,amount):
         if type(amount)==int:
             if amount>0:
-                self.balance=amount
+                self.balance+=amount
                 return 
             else:
                 print("deposit amount must be positive")
