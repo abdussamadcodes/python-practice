@@ -9,3 +9,7 @@ class Bankaccount:
                 return 
             else:
                 print("deposit amount must be positive")
+                return
+        else:
+            print("amount should be valid int")
+        
