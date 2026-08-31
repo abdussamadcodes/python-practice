@@ -1,0 +1,14 @@
+Create a BankAccount class.
+
+Requirements:
+
+Each account has an owner and balance.
+Create methods to:
+deposit money
+withdraw money
+display account information
+A withdrawal should fail if there isn't enough money.
+Create two different objects and perform different transactions on them.
+
+Thinking challenge:
+Make sure changing one account's balance does not affect the other account.
