@@ -38,4 +38,15 @@ class Bankaccount:
     def account_info(self):
         print(f"the owner is: {self.owner} and the balance is {self.balance}")
 
-    
+first=Bankaccount("rahim",1000)
+first.account_info()
+first.deposit(200)
+first.account_info()
+first.withdraw(300)
+first.account_info()
+second=Bankaccount("korim",2000)
+second.account_info()
+second.deposit(800)
+second.account_info()
+second.withdraw(500)
+second.account_info()
