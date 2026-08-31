@@ -2,16 +2,21 @@ class Bankaccount:
     def __init__(self,owner,balance):
         self.owner=owner
         self.balance=balance
+
+
     def deposit(self,amount):
         if type(amount)==int:
             if amount>0:
                 self.balance+=amount
+                print(f"{amount} was successfully deposited on the account")
                 return 
             else:
                 print("deposit amount must be positive")
                 return
         else:
             print("amount should be valid int")
+
+
     def withdraw(self,amount):
         if type(amount)==int:
             if(amount>0):
@@ -27,3 +32,9 @@ class Bankaccount:
         else:
             print("amount must be int")
             return 
+
+
+    def account_info(self):
+        print(f"the owner is: {self.owner} and the balance is {self.balance}")
+
+    
