@@ -25,6 +25,7 @@ class Bankaccount:
                     return
                 else:
                     self.balance-=amount
+                    print(f"{amount} was successfully withdrawed on the account")
                     return
             else:
                 print("withdrawl amount must be positive")
